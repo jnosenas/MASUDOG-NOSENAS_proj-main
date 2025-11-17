@@ -1,0 +1,174 @@
+/* log-in css */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #000 0%, #0d0d0d 50%);
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10%;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 60%;
+    height: 100%;
+    flex: 1;
+    background: url('../imgs/gymbg1.jpg') no-repeat center center;
+    background-size: cover;
+    filter: brightness(0.4) blur(2px);
+    z-index: 0;
+}
+main {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* Login card */
+.login-card {
+    background: rgba(26, 26, 26, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 102, 0, 0.2);
+    border-radius: 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    max-width: 25rem;
+    width: 40rem;
+    padding: 2.5rem; 
+    margin-left: 10%;
+    margin-bottom: 30%;
+}
+
+/* Headings */
+h2 {
+    color: #ff6600;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    margin-left: 20%;
+    font-weight: 700;
+}
+
+/* Inputs */
+.form-control {
+    background-color: #1a1a1a;
+    border: 1px solid rgba(255, 102, 0, 0.2);
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #ff6600;
+    box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.15);
+    background-color: #222;
+    color: #fff;
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.form-label {
+    color: #f5f5f5;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* Button */
+.btn-primary {
+    background-color: #ff6600;
+    border: none;
+    width: 100%;
+    font-weight: 600;
+    padding: 0.875rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #e65c00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Links */
+
+.text-muted {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.text-muted a {
+    color: #b5b5b5; 
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.text-muted a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+/* Flash messages */
+.flash-message {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.flash-message.success {
+    background-color: rgba(255, 102, 0, 0.15);
+    color: #ff6600;
+    border: 1px solid rgba(255, 102, 0, 0.3);
+}
+
+.flash-message.error {
+    background-color: rgba(220, 53, 69, 0.15);
+    color: #ff4c4c;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+        justify-content: center;
+    }
+
+    body::before {
+        width: 100%;
+        filter: brightness(0.3) blur(3px);
+    }
+
+    .login-card {
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    h2 {
+        margin-left: 0;
+    }
+}
